@@ -22,7 +22,7 @@
     "clean": "backstage-cli package clean",
     "prepack": "backstage-cli package prepack",
     "postpack": "backstage-cli package postpack",
-    "openapi": "yarn backstage-repo-tools package schema openapi generate --server --client-package plugins/test-react/src/schema/openapi/generated"
+    "openapi": "yarn backstage-repo-tools package schema openapi generate --server --client-package plugins/test-common/src/schema/openapi/generated"
   },
   "dependencies": {
     "@backstage/backend-defaults": "^0.17.0",

@@ -1,23 +1,23 @@
 {
-  "name": "@internal/backstage-plugin-test-react",
+  "name": "@internal/backstage-plugin-test-common",
   "version": "0.1.0",
   "license": "UNLICENSED",
   "private": true,
-  "description": "Web library for the test plugin",
+  "description": "Common functionalities for the test plugin",
   "main": "src/index.ts",
   "types": "src/index.ts",
   "publishConfig": {
     "access": "public",
-    "main": "dist/index.esm.js",
+    "main": "dist/index.cjs.js",
+    "module": "dist/index.esm.js",
     "types": "dist/index.d.ts"
   },
   "backstage": {
-    "role": "web-library",
+    "role": "common-library",
     "pluginId": "test"
   },
   "sideEffects": false,
   "scripts": {
-    "start": "backstage-cli package start",
     "build": "backstage-cli package build",
     "lint": "backstage-cli package lint",
     "test": "backstage-cli package test",
@@ -25,21 +25,14 @@
     "prepack": "backstage-cli package prepack",
     "postpack": "backstage-cli package postpack"
   },
-  "dependencies": {
-    "@backstage/core-plugin-api": "^1.12.5",
-    "@material-ui/core": "^4.9.13"
-  },
-  "peerDependencies": {
-    "react": "^16.13.1 || ^17.0.0 || ^18.0.0"
-  },
   "devDependencies": {
-    "@backstage/cli": "^0.36.1",
-    "@backstage/test-utils": "^1.7.17",
-    "@testing-library/jest-dom": "^6.0.0",
-    "@testing-library/react": "^14.0.0",
-    "react": "^16.13.1 || ^17.0.0 || ^18.0.0"
+    "@backstage/cli": "^0.36.1"
   },
   "files": [
     "dist"
-  ]
+  ],
+  "dependencies": {
+    "cross-fetch": "^4.1.0",
+    "uri-template": "^2.0.0"
+  }
 }
