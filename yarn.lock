@@ -5770,6 +5770,30 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@internal/backstage-plugin-test-common@workspace:plugins/test-common":
+  version: 0.0.0-use.local
+  resolution: "@internal/backstage-plugin-test-common@workspace:plugins/test-common"
+  dependencies:
+    "@backstage/cli": "npm:^0.36.1"
+  languageName: unknown
+  linkType: soft
+
+"@internal/backstage-plugin-test-react@workspace:plugins/test-react":
+  version: 0.0.0-use.local
+  resolution: "@internal/backstage-plugin-test-react@workspace:plugins/test-react"
+  dependencies:
+    "@backstage/cli": "npm:^0.36.1"
+    "@backstage/core-plugin-api": "npm:^1.12.5"
+    "@backstage/test-utils": "npm:^1.7.17"
+    "@material-ui/core": "npm:^4.9.13"
+    "@testing-library/jest-dom": "npm:^6.0.0"
+    "@testing-library/react": "npm:^14.0.0"
+    react: "npm:^16.13.1 || ^17.0.0 || ^18.0.0"
+  peerDependencies:
+    react: ^16.13.1 || ^17.0.0 || ^18.0.0
+  languageName: unknown
+  linkType: soft
+
 "@internationalized/date@npm:^3.12.1":
   version: 3.12.1
   resolution: "@internationalized/date@npm:3.12.1"
@@ -30245,7 +30269,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:^18.0.2":
+"react@npm:^16.13.1 || ^17.0.0 || ^18.0.0, react@npm:^18.0.2":
   version: 18.3.1
   resolution: "react@npm:18.3.1"
   dependencies:
